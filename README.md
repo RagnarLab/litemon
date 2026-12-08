@@ -168,7 +168,7 @@ prometheus.scrape "litemon_exporter" {
 
 ## Support
 
-> Development of LiteMon is sponsored by [RagnarLab](https://ragnarlab.com). RagnarLab is a Rust consultancy based in Stuttgart, Germany. We provide Rust development from prototype to product, helping you write safer software. [Interested in Rust? Get in touch with us.](https://ragnarlab.com)
+> Development of cargo-nfpm is sponsored by [RagnarLab](https://ragnarlab.com): embedded, Linux and backend software in Rust, C and C++, by Arvid Gerstmann in Stuttgart, Germany. [Tell me about your project](https://ragnarlab.com/contact/)
 
 #### License
 
